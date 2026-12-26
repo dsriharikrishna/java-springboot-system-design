@@ -1,0 +1,10 @@
+package com.commerce.order.domain;
+
+public enum OrderStatus {
+    CREATED,
+    STOCK_RESERVED,
+    PAYMENT_PENDING,
+    CONFIRMED,
+    PAYMENT_UNKNOWN,
+    CANCELLED
+}
